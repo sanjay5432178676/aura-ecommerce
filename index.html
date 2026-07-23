@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aura India | Premium Lifestyle & Gadgets Store</title>
+    <!-- Meta tags for SEO -->
+    <meta name="description" content="Explore Aura's exclusive collection of minimalist design electronics, premium lifestyle accessories, and sleek tech items. Experience seamless shopping.">
+    <meta name="keywords" content="ecommerce, electronics, smart watch, headphones, backpack, minimalist design, luxury accessories">
+    <!-- Favicon placeholder or simple emoji -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>✨</text></svg>">
+    
+    <!-- CSS Stylesheet -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Header / Navbar Section (Common) -->
+    <header id="header">
+        <div class="container nav-container">
+            <!-- Brand Logo -->
+            <a href="#home" class="logo" id="nav-logo">
+                <img src="assets/logo.png" alt="Aura Logo">
+                <span>AURA</span>
+            </a>
+            
+            <!-- Desktop Nav Links -->
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="#home" class="nav-link active" data-view="home">Home</a></li>
+                    <li><a href="#products" class="nav-link" data-view="products">Products</a></li>
+                    <li><a href="#about" class="nav-link" data-view="about">About Us</a></li>
+                    <li><a href="#contact" class="nav-link" data-view="contact">Contact Us</a></li>
+                </ul>
+            </nav>
+            
+            <!-- Navbar Actions -->
+            <div class="nav-actions">
+                <!-- Search bar -->
+                <div class="search-bar">
+                    <form id="navbar-search-form">
+                        <input type="text" id="navbar-search-input" placeholder="Search products..." autocomplete="off">
+                        <i data-lucide="search"></i>
+                    </form>
+                </div>
+                
+                <!-- Cart Button -->
+                <a href="#cart" class="btn-icon btn-outline btn cart-icon-btn" title="View Cart">
+                    <i data-lucide="shopping-cart"></i>
+                    <span class="cart-badge" id="cart-badge-count">0</span>
+                </a>
+                
+                <!-- Mobile Navigation Toggle -->
+                <div class="mobile-toggle" id="mobile-nav-toggle">
+                    <i data-lucide="menu"></i>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Dynamic Content Area (Viewport) -->
+    <main id="app-viewport">
+        <!-- Views will load here dynamically via client-side routing -->
+    </main>
+
+    <!-- Footer Section (Common) -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <!-- Brand details -->
+                <div class="footer-brand">
+                    <a href="#home" class="logo">
+                        <img src="assets/logo.png" alt="Aura Logo">
+                        <span>AURA</span>
+                    </a>
+                    <p>Crafting high-end, premium minimalist lifestyle accessories and high-performance smart gadgets for the contemporary lifestyle.</p>
+                    <div class="social-links">
+                        <a href="https://facebook.com" target="_blank" class="social-btn"><i data-lucide="facebook"></i></a>
+                        <a href="https://twitter.com" target="_blank" class="social-btn"><i data-lucide="twitter"></i></a>
+                        <a href="https://instagram.com" target="_blank" class="social-btn"><i data-lucide="instagram"></i></a>
+                        <a href="https://linkedin.com" target="_blank" class="social-btn"><i data-lucide="linkedin"></i></a>
+                    </div>
+                </div>
+                
+                <!-- Quick links -->
+                <div class="footer-col">
+                    <h4>Shop</h4>
+                    <ul class="footer-links">
+                        <li><a href="#category?name=audio">Audio Gear</a></li>
+                        <li><a href="#category?name=wearables">Wearables</a></li>
+                        <li><a href="#category?name=gear">Travel Gear</a></li>
+                        <li><a href="#products">All Products</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Company links -->
+                <div class="footer-col">
+                    <h4>Company</h4>
+                    <ul class="footer-links">
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#contact">Contact Us</a></li>
+                        <li><a href="#home">Careers</a></li>
+                        <li><a href="#home">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Newsletter -->
+                <div class="footer-col footer-newsletter">
+                    <h4>Newsletter</h4>
+                    <p>Subscribe to receive news on collection launches, exclusive events and design drops.</p>
+                    <form class="newsletter-form" id="newsletter-form">
+                        <input type="email" placeholder="Your email address" required>
+                        <button type="submit" class="btn btn-primary" style="padding: 12px 20px;"><i data-lucide="arrow-right"></i></button>
+                    </form>
+                </div>
+            </div>
+            
+            <!-- Bottom bar -->
+            <div class="footer-bottom">
+                <p>&copy; 2026 Aura India E-Commerce. All rights reserved. Designed for premium users.</p>
+                <p>Terms of Service &bull; Refund Policy &bull; Cookie Preferences</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll To Top Button (Common) -->
+    <div class="scroll-top" id="scroll-to-top" title="Scroll to top">
+        <i data-lucide="arrow-up"></i>
+    </div>
+
+    <!-- Scripts (External & CDN) -->
+    <!-- jQuery for contact validation -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+    
+    <!-- Lucide Icons -->
+    <script src="https://cdn.jsdelivr.net/npm/lucide/dist/umd/lucide.min.js"></script>
+    
+    <!-- Custom SPA Router & Controller Logic -->
+    <script src="js/app.js"></script>
+    
+    <!-- Custom Contact Validation Logic -->
+    <script src="js/validation.js"></script>
+</body>
+</html>
